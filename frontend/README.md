@@ -1,12 +1,73 @@
-# React + Vite
+<p align="center">
+  <img src="https://img.icons8.com/plasticine/100/null/saving-book.png" width="120" alt="Logo do Projeto de Gestão de Alunos"/>
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<h1 align="center"><strong>Sistema de Gestão de Alunos - Frontend</strong></h1>
 
-Currently, two official plugins are available:
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Styled--Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white" />
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<p align="center">
+  <a href="#-primeiros-passos">Primeiros Passos</a> •
+  <a href="#-rotas">Rotas</a> •
+  <a href="#-backend">Backend</a> •
+  <a href="../README.md">Início</a>
+</p>
 
-## Expanding the ESLint configuration
+<p align="center">
+  <b>Frontend para gestão de notas e frequência de alunos.</b>
+</p>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+<h2 id="-primeiros-passos">🚀 Primeiros Passos</h2>
+
+Siga os passos abaixo para executar o projeto em seu ambiente local.
+
+### **Pré-requisitos**
+
+Antes de começar, você precisará ter as seguintes ferramentas instaladas em sua máquina:
+* [Node.js](https://nodejs.org/en/)
+* [Yarn](https://yarnpkg.com/) 
+* [Git](https://git-scm.com/)
+
+### **Configuração**
+
+Crie um arquivo `.env` na pasta frontend com base no seguinte formato:
+
+```env
+VITE_BACKEND_URL=http://localhost:8000
+```
+
+### **Iniciando a aplicação**
+
+```bash
+cd frontend
+yarn install
+yarn dev
+```
+---
+
+<h2 id="-rotas">📍 Rotas da aplicação</h2>
+
+| Rota | Descrição | Exemplo |
+| :--- | :--- | :--- |
+| <kbd>/</kbd> | Página para cadastrar um aluno. | <img src="../.github/cadastro.png" alt="Tela de cadastro de aluno" width="400"/> |
+| <kbd>/class</kbd> | Página que mostra todos os alunos e detalhes. | <img src="../.github/turma.png" alt="Tela de listagem de alunos" width="400"/> |
+
+---
+
+<h2 id="-backend">🔌 Backend</h2>
+
+A API RESTful serve como a espinha dorsal do sistema, gerenciando toda a lógica de negócio e a comunicação com o banco de dados. As instruções para configurar o ambiente, conectar-se ao MongoDB e iniciar o servidor estão no README do backend.
+
+👉 [Acessar o README do Backend](../backend/README.md)
+
+---
+
+<p align="center">
+Feito com 🩵 para o processo seletivo da DTI Digital
+</p>
