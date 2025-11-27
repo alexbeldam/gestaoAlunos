@@ -51,8 +51,8 @@ Antes de começar, você precisará ter as seguintes ferramentas instaladas em s
 ### **Clonando o Repositório**
 
 ```bash
-git clone https://github.com/alexbeldam/gestaoAlunos.git
-cd gestaoAlunos
+git clone https://github.com/alexbeldam/academic-manager.git
+cd academic-manager
 ```
 
 ### **Configuração e Execução**
